@@ -29,7 +29,20 @@ app.get('/api/student', async (req, res) => {
     }
 });
 app.get('/saludo', (req, res) => {
-    res.send('Hola, buenas tardes');
+    const videoId = "dQw4w9WgXcQ";
+    res.send(`
+        <div style="text-align: center;">
+            <h1>Hola, buenas tardes</h1>
+        <iframe 
+            width="640" 
+            height="390" 
+            src="https://www.youtube.com/embed/${videoId}?autoplay=1&mute=1"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+        </div>
+    `);
 });
 app.listen(PORT, () => {
   console.log(`Server is running at http://localhost:${PORT}`);
