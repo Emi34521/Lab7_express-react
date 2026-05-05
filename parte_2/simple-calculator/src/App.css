@@ -1,0 +1,105 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #7676f0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.calculator {
+    width: 320px;
+    background: #16213e;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+}
+
+/* Display */
+.display {
+    background: #0f3460;
+    padding: 28px 24px 20px;
+    text-align: right;
+    min-height: 100px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+.display-text {
+    color: #e2e8f0;
+    font-size: 2.8em;
+    font-weight: 300;
+    letter-spacing: 2px;
+    word-break: break-all;
+}
+
+/* Grid de botones */
+.button-panel {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: #0d1b2a;
+    padding: 1px;
+}
+
+/* Base de todos los botones */
+.btn {
+    padding: 22px 0;
+    font-size: 1.3em;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: filter 0.15s ease, transform 0.1s ease;
+    letter-spacing: 0.5px;
+}
+
+.btn:hover {
+    filter: brightness(1.15);
+}
+
+.btn:active {
+    transform: scale(0.94);
+    filter: brightness(0.9);
+}
+
+/* Números — gris oscuro */
+.btn-number {
+    background: #1e2d3d;
+    color: #cbd5e1;
+}
+
+/* Operadores +, -, *, / — ámbar */
+.btn-operator {
+    background: #854f0b;
+    color: #fac775;
+}
+
+/* AC — rojo */
+.btn-danger {
+    background: #7f1d1d;
+    color: #fca5a5;
+}
+
+/* DEL — naranja suave */
+.btn-warning {
+    background: #78350f;
+    color: #fde68a;
+}
+
+/* Igual — azul */
+.btn-equals {
+    background: #1e40af;
+    color: #bfdbfe;
+}
+
+/* Celda vacía */
+.btn-empty {
+    background: #16213e;
+}
